@@ -1,0 +1,97 @@
+/* Design général */
+body {
+  background-color: #F8F9FA;
+  font-family: 'Roboto', sans-serif;
+  color: #212529;
+  margin: 0;
+}
+
+h1, h2 {
+  font-family: 'Lora', serif;
+}
+
+.container {
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 0;
+  text-align: center;
+}
+
+/* Bannière avec photo d'art abstrait (Unsplash) */
+.banner {
+  background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1541963463532-d68292c34b19?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 160px 0;
+  text-align: center;
+}
+
+.banner h1 {
+  font-size: 60px;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.banner h2 {
+  font-weight: 300;
+  font-size: 22px;
+  margin-top: 10px;
+  font-style: italic;
+}
+
+/* Cartes épurées */
+.card-white {
+  background: white;
+  padding: 50px;
+  margin-top: 35px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  border-radius: 2px; /* Bordures plus carrées pour un look galerie d'art */
+}
+
+/* Bouton principal */
+.btn-blue {
+  background-color: #1A1A1A; /* Noir profond pour un look luxe/art */
+  color: white;
+  padding: 18px 40px;
+  border-radius: 0; /* Bouton carré pour le style artistique */
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 30px;
+  transition: all 0.3s ease;
+  border: 1px solid white;
+}
+
+.btn-blue:hover {
+  background-color: white;
+  color: #1A1A1A;
+  border: 1px solid #1A1A1A;
+}
+
+/* Lien Instagram Balthazar */
+.artist-link {
+  color: #1A1A1A;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  border-bottom: 2px solid #1A1A1A;
+  padding-bottom: 5px;
+  transition: opacity 0.3s ease;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.artist-link:hover {
+  opacity: 0.6;
+}
+
+.footer {
+  margin-top: 80px;
+  padding-bottom: 30px;
+  color: #AAA;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
